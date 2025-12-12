@@ -1,0 +1,27 @@
+.container-responsivo {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+/* Badge IMAX customizado */
+.bg-imax {
+  background-color: #000000 !important;
+  color: #ff8c00 !important;
+  font-weight: bold;
+}
+
+/* Tablet e dispositivos menores */
+@media (max-width: 992px) {
+  .container-responsivo {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container-responsivo {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}

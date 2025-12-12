@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cadastro de Salas</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	<link rel="stylesheet" href="cadastro-salas.css">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+	<!-- Navbar -->
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="../../../index.html">Home</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+				aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav">
+					<li class="nav-item"><a class="nav-link" href="../filmes/cadastro-filmes.html">Filmes</a></li>
+					<li class="nav-item"><a class="nav-link active" href="cadastro-salas.html">Salas</a></li>
+					<li class="nav-item"><a class="nav-link" href="../sessoes/cadastro-sessoes.html">Sessões</a></li>
+					<li class="nav-item"><a class="nav-link" href="../sessoes/sessoes.html">Listar Sessões</a></li>
+					<li class="nav-item"><a class="nav-link" href="../ingressos/venda-ingressos.html">Venda de
+							Ingressos</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<div class="container-fluid container-responsivo my-4">
+		<h2 class="mb-5 text-center">Salas</h2>
+		<div class="row g-4 align-items-start">
+			<!-- Formulário - Lado Esquerdo -->
+			<div class="col-12 col-lg-6">
+				<div class="bg-secondary bg-opacity-10 p-4 rounded shadow-sm h-100">
+					<h4 class="mb-4">Cadastrar Sala</h4>
+					<form>
+						<div class="mb-3">
+							<label for="nomeSala" class="form-label">Nome da Sala:</label>
+							<input type="text" class="form-control form-control-md" id="nomeSala"
+								placeholder="Digite o nome da sala" required>
+						</div>
+						<div class="mb-3">
+							<label for="capacidade" class="form-label">Capacidade:</label>
+							<input type="number" class="form-control form-control-md" id="capacidade" required>
+						</div>
+						<div class="mb-3">
+							<label for="tipoSala" class="form-label">Tipo de Sala:</label>
+							<select class="form-select form-select-md" id="tipoSala">
+								<option value="2D">2D</option>
+								<option value="3D" selected>3D</option>
+								<option value="IMAX">IMAX</option>
+							</select>
+						</div>
+						<button type="submit" class="btn btn-primary btn-md w-100">Cadastrar Sala</button>
+					</form>
+				</div>
+			</div>
+			<!-- Listagem - Lado Direito -->
+			<div class="col-12 col-lg-6">
+				<div class="bg-secondary bg-opacity-10 p-4 rounded shadow-sm">
+					<div class="d-flex justify-content-between align-items-center mb-4">
+						<h4 class="mb-0">Salas Cadastradas</h4>
+						<button class="btn btn-sm btn-outline-danger" onclick="limparSalas()">
+							<i class="bi bi-trash"></i> Limpar Todos </button>
+					</div>
+					<div id="listaSalas" class="d-flex flex-column"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="../../models/sala.js"></script>
+	<script src="cadastro-salas.js"></script>
+</body>
+
+</html>

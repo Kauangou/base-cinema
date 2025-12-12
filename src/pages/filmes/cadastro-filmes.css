@@ -1,0 +1,70 @@
+.container-responsivo {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.bg-orange {
+  background-color: #ff8c00 !important;
+  color: white;
+}
+
+/* Ícone de seta do accordion */
+.accordion-button::after {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-left: auto;
+  content: "";
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-size: 1.25rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(-180deg);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.accordion-item {
+  margin-bottom: 1rem;
+  border: 1px solid #dee2e6 !important;
+  border-radius: 0.375rem !important;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  background-color: #ffffff;
+}
+
+.accordion-item:last-child {
+  margin-bottom: 0;
+}
+
+.accordion-button {
+  background-color: #f8f9fa;
+  border-radius: 0.375rem !important;
+  padding: 1.25rem 1.5rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #e9ecef;
+  box-shadow: none;
+}
+
+.accordion-body {
+  padding: 1.5rem;
+}
+
+/* Tablet e dispositivos menores */
+@media (max-width: 992px) {
+  .container-responsivo {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container-responsivo {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
